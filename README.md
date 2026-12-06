@@ -9,8 +9,8 @@ AI와 함께 개발하더라도 기능마다 테스트 목표를 먼저 세우�
 
 ### Projects
 
-- 🎮 [DFGG](https://github.com/JuHyeong424/JuHyeong424/blob/main/PORTFOLIO.md#dfgg) (2026.08 ~ 현재) · 롤 게임 화면 위에 다음 아이템을 실시간으로 추천해 주는 Windows 앱
-- 📖 [톨리](https://github.com/JuHyeong424/JuHyeong424/blob/main/PORTFOLIO.md#tolli) (2026.05 ~ 현재) · 매일 성경 한 구절을 외우는 iOS·Android 앱
+- 🎮 [DFGG](https://github.com/woowacourse-teams/2026-dfgg) (2026.08 ~ 현재) · 롤 게임 화면 위에 다음 아이템을 실시간으로 추천해 주는 Windows 앱
+- 📖 [톨리](https://github.com/tolli-dev/tolli_FE) (2026.05 ~ 현재) · 매일 성경 한 구절을 외우는 iOS·Android 앱
 
 ### Open Source
 
